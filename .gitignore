@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ML/RL specific
+*.h5
+*.pkl
+*.pth
+*.ckpt
+*.zip
+logs/
+runs/
+tensorboard_logs/
+wandb/
+models/*.zip
+videos/
+
+# Data
+data/*.csv
+*.npy
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
